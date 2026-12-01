@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SYSTEM BHAI</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1523069849692780');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1523069849692780&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+    background: #001d19;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 12px;
+    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    background:
+    radial-gradient(ellipse at center, #003e34 0%, #00251f 58%, #001b17 100%);
+}
+
+.container {
+    width: 100%;
+    max-width: 292px;
+    min-height: 446px;
+    padding: 19px 12px 15px;
+    text-align: center;
+    position: relative;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #061c20, #03171b);
+    border: 1px solid rgba(0, 255, 179, 0.40);
+    box-shadow: 0 0 24px rgba(0,255,170,0.10);
+    animation: cardIn 1s ease both;
+}
+
+@keyframes cardIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.profile {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 13px;
+    border-radius: 50%;
+    padding: 3px;
+    background: #00f5b5;
+    box-shadow:
+    0 0 8px #00ffc3,
+    0 0 18px rgba(0,255,195,0.75);
+    animation: glow 2s infinite alternate;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 8px #00ffc3; }
+    to { box-shadow: 0 0 20px #00ffc3, 0 0 30px #00ffc3; }
+}
+
+.badge-text {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid #00b98a;
+    border-radius: 30px;
+    color: #00f5b5;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    color: white;
+    font-size: 23px;
+    line-height: 1.15;
+    font-weight: 900;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+h1 span {
+    color: #00edb0;
+    display: block;
+}
+
+.subheading {
+    color: #00f5b5;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    letter-spacing: 0.2px;
+}
+
+.description {
+    color: #c4d8df;
+    font-size: 9px;
+    margin-bottom: 17px;
+}
+
+.join-btn {
+    width: 100%;
+    min-height: 48px;
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(105deg, #00e99d, #00d4df);
+    color: #001c20;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 0.2px;
+    cursor: pointer;
+    box-shadow: 0 5px 18px rgba(0,235,185,0.22);
+    transition: 0.3s;
+    animation: buttonGlow 2s infinite alternate;
+}
+
+.join-btn:hover {
+    transform: scale(1.025);
+}
+
+@keyframes buttonGlow {
+    from { box-shadow: 0 0 10px rgba(0,255,180,0.2); }
+    to { box-shadow: 0 0 23px rgba(0,255,210,0.5); }
+}
+
+.access {
+    color: #00e9ff;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 0.8px;
+    margin-top: 12px;
+}
+
+.timer {
+    color: #00f5b5;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    margin-top: 9px;
+    margin-bottom: 17px;
+}
+
+.footer {
+    border-top: 1px solid rgba(150,220,220,0.17);
+    padding-top: 19px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-item strong {
+    display: block;
+    color: #00f5c0;
+    font-size: 16px;
+    font-weight: 900;
+    margin-bottom: 9px;
+}
+
+.footer-item small {
+    color: #b8d0dc;
+    font-size: 7px;
+    letter-spacing: 0.3px;
+}
+
+@media (max-width: 350px) {
+    .container {
+        max-width: 280px;
+    }
+    h1 {
+        font-size: 21px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="profile">
+        <img
+        src="https://www.image2url.com/r2/default/images/1796129931709-a9b94327-41c0-4a86-a90e-78579350759d.png"
+        alt="SYSTEM BHAI DP">
+    </div>
+
+    <div class="badge-text">
+        ◉ COMMUNITY &amp; STRATEGY
+    </div>
+
+    <h1>
+        WELCOME TO
+        <span>SYSTEM BHAI</span>
+    </h1>
+
+    <div class="subheading">
+        🔥 JOIN OUR VIP TELEGRAM COMMUNITY 🔥
+    </div>
+
+    <div class="description">
+        Market Trends · Strategy Discussions · Daily Updates
+    </div>
+
+    <button class="join-btn" id="joinBtn">
+        ➤ JOIN VIP CHANNEL →
+    </button>
+
+    <div class="access">
+        ⚡ INSTANT ACCESS · FREE COMMUNITY
+    </div>
+
+    <div class="timer" id="timer">
+        ⚡ TELEGRAM OPENING IN 1S...
+    </div>
+
+    <div class="footer">
+
+        <div class="footer-item">
+            <strong>24/7</strong>
+            <small>COMMUNITY</small>
+        </div>
+
+        <div class="footer-item">
+            <strong>VIP</strong>
+            <small>ACCESS</small>
+        </div>
+
+        <div class="footer-item">
+            <strong>LIVE</strong>
+            <small>UPDATES</small>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+const channelLink = "https://t.me/+mPg0L6NRrykyYTc1";
+
+document.getElementById("joinBtn").addEventListener("click", function() {
+
+    const btn = this;
+    const timer = document.getElementById("timer");
+
+    btn.disabled = true;
+    btn.innerHTML = "✓ OPENING TELEGRAM...";
+
+    if (typeof fbq === "function") {
+        fbq('track', 'Subscribe');
+    }
+
+    let seconds = 1;
+
+    timer.innerHTML = "⚡ TELEGRAM OPENING IN " + seconds + "S...";
+
+    setTimeout(function() {
+        window.location.href = channelLink;
+    }, 1000);
+
+});
+</script>
+
+</body>
+</html>
